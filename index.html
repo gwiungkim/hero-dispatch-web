@@ -27,9 +27,9 @@
     function show(text, type) { if (type !== "error") { console.warn(text); return; } message.textContent = text; message.style.display = "block"; }
     var config = {
       arguments: [],
-      dataUrl: "Build/out.data.unityweb",
-      frameworkUrl: "Build/out.framework.js.unityweb",
-      codeUrl: "Build/out.wasm.unityweb",
+      dataUrl: "Build/v2.data.unityweb",
+      frameworkUrl: "Build/v2.framework.js.unityweb",
+      codeUrl: "Build/v2.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DefaultCompany",
       productName: "파견용사Inc",
@@ -38,7 +38,7 @@
       showBanner: show
     };
     var script = document.createElement("script");
-    script.src = "Build/out.loader.js";
+    script.src = "Build/v2.loader.js";
     script.onload = function () {
       createUnityInstance(document.getElementById("unity-canvas"), config, function (p) { document.getElementById("bar").style.width = 100 * p + "%"; })
         .then(function () { document.getElementById("loading").remove(); })
